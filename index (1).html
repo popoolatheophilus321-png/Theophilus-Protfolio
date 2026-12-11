@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Theophilus | Architecture Portfolio</title>
+  <meta name="description" content="Architecture portfolio of Theophilus.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a href="#home" class="logo">THEOPHILUS<span>.</span></a>
+    <button class="menu-btn" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow">Architecture Portfolio</p>
+        <h1>Designing spaces that shape how people live.</h1>
+        <p>I'm Theophilus. I create thoughtful, functional and sustainable designs.</p>
+        <a href="#projects" class="btn">View Projects</a>
+        <a href="#contact" class="btn outline">Contact Me</a>
+      </div>
+      <svg class="hero-art" viewBox="0 0 400 320" role="img" aria-label="Line drawing of a modern building">
+        <path d="M20 290H380M60 290V120H200V290M200 290V60H340V290M45 120H215M185 60H355"/>
+        <path d="M85 150h35v40H85zM140 150h35v40h-35zM85 215h35v40H85zM140 290v-70h35v70M225 90h90v35h-90zM225 155h90v35h-90zM225 220h90v35h-90z"/>
+      </svg>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p class="lead">I believe good architecture balances beauty, function and the environment. My approach starts with listening, then turning ideas into clear drawings and 3D concepts.</p>
+      <ul class="skills">
+        <li>Architectural Design</li><li>AutoCAD</li><li>Revit</li><li>SketchUp</li><li>3D Rendering</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <p class="note">Sample concepts. Replace them with your own work.</p>
+      <div class="filters">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="residential">Residential</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter" data-filter="public">Public</button>
+      </div>
+      <div class="grid">
+        <article class="card" tabindex="0" data-category="residential" data-info="A concept for a family home with natural ventilation, a courtyard and wide shaded windows.">
+          <div class="thumb t1"></div><h3>Courtyard House</h3><p>Residential</p>
+        </article>
+        <article class="card" tabindex="0" data-category="commercial" data-info="A concept office block with vertical sun shades and flexible open floors.">
+          <div class="thumb t2"></div><h3>Skyline Offices</h3><p>Commercial</p>
+        </article>
+        <article class="card" tabindex="0" data-category="public" data-info="A concept community library with a daylight-filled reading hall and garden.">
+          <div class="thumb t3"></div><h3>Community Library</h3><p>Public</p>
+        </article>
+        <article class="card" tabindex="0" data-category="residential" data-info="A concept for compact duplex units with shared green space and rainwater collection.">
+          <div class="thumb t4"></div><h3>Green Duplex</h3><p>Residential</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="services" class="section reveal">
+      <h2>Services</h2>
+      <div class="grid">
+        <div class="service"><h3>Concept Design</h3><p>Ideas, sketches and layouts shaped around your needs.</p></div>
+        <div class="service"><h3>Technical Drawings</h3><p>Floor plans, sections and elevations.</p></div>
+        <div class="service"><h3>3D Visualisation</h3><p>Models and renders so you can see it before it's built.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Get In Touch</h2>
+      <div class="contact">
+        <div>
+          <p><strong>Email:</strong> <a href="mailto:popoolatheophilus15@gmail.com">popoolatheophilus15@gmail.com</a></p>
+          <p><strong>Phone:</strong> <a href="tel:+2349033148102">09033148102</a></p>
+          <p><strong>WhatsApp:</strong> <a href="https://wa.me/2349033148102" target="_blank" rel="noopener">Send a message</a></p>
+        </div>
+        <form id="contact-form">
+          <label for="name">Name</label>
+          <input id="name" required>
+          <label for="email">Email</label>
+          <input id="email" type="email" required>
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" required></textarea>
+          <button class="btn" type="submit">Send Message</button>
+          <p id="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="modal">
+    <h3 id="modal-title"></h3>
+    <p id="modal-info"></p>
+    <button class="btn" id="modal-close">Close</button>
+  </dialog>
+
+  <footer>&copy; <span id="year"></span> Theophilus. All rights reserved.</footer>
+  <script src="script.js"></script>
+</body>
+</html>
